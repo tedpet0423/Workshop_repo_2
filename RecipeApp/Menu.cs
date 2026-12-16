@@ -18,7 +18,11 @@ public class Menu
             Console.WriteLine("1. Visa alla recept");
             Console.WriteLine("2. Avsluta");
             Console.Write("Välj: ");
-            int choice = int.Parse(Console.ReadLine() ?? "");
+            if (!int.TryParse(Console.ReadLine(), out int choice))
+            {
+                Console.WriteLine("Skriv en siffra från menyn.");
+                continue;
+            }
 
             switch (choice)
             {
