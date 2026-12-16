@@ -4,6 +4,8 @@ class Program
 {
     static void Main(string[] args)
     {
+        Console.WriteLine("Välkommen till receptsamlingen!");
+
         bool running = true;
         while (running)
         {
