@@ -6,27 +6,15 @@ class Program
     {
         Console.WriteLine("Välkommen till receptsamlingen!");
 
-        bool running = true;
-        while (running)
-        {
-            Console.WriteLine();
-            Console.WriteLine("1. Visa alla recept");
-            Console.WriteLine("2. Avsluta");
-            Console.Write("Välj: ");
-            int choice = int.Parse(Console.ReadLine() ?? "");
+        RecipeBook recipeBook = new RecipeBook();
 
-            if (choice == 1)
-            {
-                Console.WriteLine("Det finns inga recept än.");
-            }
-            else if (choice == 2)
-            {
-                running = false;
-            }
-            else
-            {
-                Console.WriteLine("Det valet finns inte.");
-            }
-        }
+        // Exempelrecept, tills det går att lägga till egna.
+        Recipe pancakes = new Recipe("Pannkakor", 4);
+        pancakes.AddIngredient(new Ingredient("mjöl", 3, "dl"));
+        pancakes.AddIngredient(new Ingredient("mjölk", 6, "dl"));
+        recipeBook.Add(pancakes);
+
+        Menu menu = new Menu(recipeBook);
+        menu.Run();
     }
 }
