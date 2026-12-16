@@ -1,6 +1,6 @@
 # Workshop 2 – Projektstart: repo, tavla och struktur
 
-> **Klona inte det här repot.** Här finns bara instruktionen. Ni skapar ett eget repo i steg 1.
+> **Ni ska inte arbeta i det här repot.** Här finns instruktionen och ett litet exempel, en receptsamling. Ni skapar ett eget repo i steg 1. Titta gärna under **Issues** och **Pull requests** för att se hur kort, gren och kod hänger ihop, men kopiera inte koden till ert projekt.
 
 ## Vad ni gör i dag
 
@@ -84,6 +84,8 @@ Använder ni inte repot i projektet gör ni om del 1 och 2 tillsammans innan ni 
 3. Gå till ert repo, öppna fliken **Projects**, klicka på **Link a project** och välj tavlan.
 
 Tavlan har kolumnerna **Todo**, **In Progress** och **Done**. Det räcker för att komma i gång.
+
+Valde ni en annan mall kan kolumnerna heta **Backlog**, **Ready**, **In progress**, **In review** och **Done**. Det fungerar lika bra. Använd då **Backlog** där det står **Todo** i instruktionen.
 
 ### Steg 5. Ge rätt personer tillgång (Person A)
 
@@ -194,7 +196,7 @@ Tre tips:
 
 ### Steg 11. Titta på ett exempel
 
-Så här kan ett konsolprogram för en **receptsamling** delas upp:
+Så här kan ett konsolprogram för en **receptsamling** delas upp. Delar av det finns som kod i mappen `RecipeApp`:
 
 ```
 recipe-app/                    ← repot
