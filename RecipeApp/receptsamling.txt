@@ -1,0 +1,18 @@
+Pannkakor;4
+mjöl;3;dl
+mjölk;6;dl
+ägg;3;st
+salt;1;krm
+
+Pasta med tomatsås;2
+pasta;200;g
+krossade tomater;400;g
+gul lök;1;st
+vitlöksklyfta;2;st
+
+Kladdkaka;8
+smör;100;g
+socker;3;dl
+ägg;2;st
+vetemjöl;1;dl
+kakao;4;msk

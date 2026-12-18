@@ -217,7 +217,8 @@ recipe-app/                    ← repot
     ├── Recipe.cs
     ├── Ingredient.cs
     ├── RecipeBook.cs
-    └── RecipeFile.cs
+    ├── RecipeFile.cs
+    └── receptsamling.txt      ← recepten, sparade som text
 ```
 
 | Klass | Ansvar | Exempel på metoder |
