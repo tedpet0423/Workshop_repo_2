@@ -10,8 +10,9 @@ När ni går härifrån har ni:
 
 1. ett repo med en solution som går att klona och starta,
 2. en tavla i GitHub Projects med de första user stories,
-3. provat ett helt arbetsvarv, från kort på tavlan till färdig kod i `main`,
-4. en första skiss på vilka klasser ni behöver.
+3. en första skiss på vilka klasser ni behöver.
+
+Del 3, ett helt arbetsvarv med pull requests, är frivillig. Pull requests krävs inte i projektet, men vill ni prova på dem är det ett bra tillfälle.
 
 Kör ni fast skriver ni upp er på kön på tavlan i salen, så kommer läraren.
 
@@ -126,7 +127,9 @@ Lägg in minst **tre** user stories i dag, gärna alla om ni hinner. Är ni två
 
 ---
 
-## Del 3: Ett helt arbetsvarv
+## Del 3 (frivillig): Ett helt arbetsvarv
+
+Den här delen är frivillig. Pull requests krävs inte i projektarbetet. Vill ni hoppa över den går ni direkt till del 4.
 
 Nu provar ni hur arbetet går till när ni är två. Ni gör var sin liten ändring samtidigt, på samma rad. Det blir en konflikt med flit, precis som i `Secrets.txt` i workshop 1.
 
@@ -182,7 +185,7 @@ ta ett kort → In Progress → ny gren från main → koda och committa
             → pull request → partnern läser och mergar → Done
 ```
 
-Att arbeta med grenar och pull requests är en rekommendation, inte ett krav. Kraven på tavla, repo och commits står i projektbeskrivningen, avsnitt 8 och 9.
+Att arbeta med grenar och pull requests är frivilligt, inte ett krav. Kraven på tavla, repo och commits står i projektbeskrivningen, avsnitt 8 och 9.
 
 Tre tips:
 
@@ -263,12 +266,12 @@ Använd papper eller whiteboard. Skriv ingen kod än.
 - [ ] Alla har minst en commit med rätt namn.
 - [ ] Alla kan flytta kort på tavlan. Är det projektets tavla har lärarna tillgång till den.
 - [ ] Minst tre user stories ligger på tavlan, och en av dem har acceptanskriterier.
-- [ ] Två pull requests är mergade till `main`, och ni har löst konflikten.
 - [ ] Ni har en skiss med två eller tre klasser.
 - [ ] Ni vet vad som återstår innan projektet kan börja: partner, val av projekt eller ett riktigt projektrepo.
 
 ## Om ni hinner
 
+- Gör del 3, om ni hoppade över den.
 - Lägg in resten av kravspecens user stories.
 - Skriv en kommentar på de kort där något är oklart. Det blir underlag när ni ska ta ställning.
 - Skapa mappen `docs` och lägg in fotot av skissen.
